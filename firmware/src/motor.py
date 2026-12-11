@@ -85,12 +85,9 @@ class Motor(Dynamixel):
 
     @torque.setter
     def torque(self, val):
-        val = max(0, min(val, self.max_trq))
-        temp = self.torque_enabled
-        self.torque_enabled = False
-        self.current_limit = val
-        # Do not switch the motor on if the host disabled it.
-        self.torque_enabled = temp
+        # Current Limit is in EEPROM. The driver turns torque off for the
+        # write and back on only if it was on.
+        self.current_limit = max(0, min(val, self.max_trq))
 
     @property
     def speed(self):
@@ -273,11 +270,6 @@ class Arm(Motor):
 
     @torque.setter
     def torque(self, val):
-        val = max(0, min(val, self.max_trq))
-        val = val << 2
-        temp = self.torque_enabled
-        self.torque_enabled = False
-        self.current_limit = val
-        # Do not switch the motor on if the host disabled it.
-        self.torque_enabled = temp
+        # See Motor.torque: the driver handles the EEPROM torque toggle.
+        self.current_limit = max(0, min(val, self.max_trq)) << 2
 
