@@ -27,14 +27,14 @@ registers:
     description: Reports the state of House1.
   TrqHouse1:
     address: 64
-    access: Read/Write
+    access: [Read,Write]
     type: U8
     minValue: 0
     maxValue: 100
     description: Torque limit for House1.
   SpdHouse1:
     address: 80
-    access: Read/Write
+    access: [Read,Write]
     type: U8
     minValue: 0
     maxValue: 200
@@ -55,14 +55,14 @@ registers:
     description: Reports the state of House2.
   TrqHouse2:
     address: 65
-    access: Read/Write
+    access: [Read,Write]
     type: U8
     minValue: 0
     maxValue: 100
     description: Torque limit for House2.
   SpdHouse2:
     address: 81
-    access: Read/Write
+    access: [Read,Write]
     type: U8
     minValue: 0
     maxValue: 200
@@ -83,14 +83,14 @@ registers:
     description: Reports the state of House3.
   TrqHouse3:
     address: 66
-    access: Read/Write
+    access: [Read,Write]
     type: U8
     minValue: 0
     maxValue: 100
     description: Torque limit for House3.
   SpdHouse3:
     address: 82
-    access: Read/Write
+    access: [Read,Write]
     type: U8
     minValue: 0
     maxValue: 200
@@ -111,14 +111,14 @@ registers:
     description: Reports the state of Door1.
   TrqDoor1:
     address: 67
-    access: Read/Write
+    access: [Read,Write]
     type: U8
     minValue: 0
     maxValue: 100
     description: Torque limit for Door1.
   SpdDoor1:
     address: 83
-    access: Read/Write
+    access: [Read,Write]
     type: U8
     minValue: 0
     maxValue: 200
@@ -139,14 +139,14 @@ registers:
     description: Reports the state of Door2.
   TrqDoor2:
     address: 68
-    access: Read/Write
+    access: [Read,Write]
     type: U8
     minValue: 0
     maxValue: 100
     description: Torque limit for Door2.
   SpdDoor2:
     address: 84
-    access: Read/Write
+    access: [Read,Write]
     type: U8
     minValue: 0
     maxValue: 200
@@ -167,14 +167,14 @@ registers:
     description: Reports the state of Door3.
   TrqDoor3:
     address: 69
-    access: Read/Write
+    access: [Read,Write]
     type: U8
     minValue: 0
     maxValue: 100
     description: Torque limit for Door3.
   SpdDoor3:
     address: 85
-    access: Read/Write
+    access: [Read,Write]
     type: U8
     minValue: 0
     maxValue: 200
@@ -195,14 +195,14 @@ registers:
     description: Reports the state of Block1.
   TrqBlock1:
     address: 70
-    access: Read/Write
+    access: [Read,Write]
     type: U8
     minValue: 0
     maxValue: 100
     description: Torque limit for Block1.
   SpdBlock1:
     address: 86
-    access: Read/Write
+    access: [Read,Write]
     type: U8
     minValue: 0
     maxValue: 100
@@ -223,14 +223,14 @@ registers:
     description: Reports the state of Block2.
   TrqBlock2:
     address: 71
-    access: Read/Write
+    access: [Read,Write]
     type: U8
     minValue: 0
     maxValue: 100
     description: Torque limit for Block2.
   SpdBlock2:
     address: 87
-    access: Read/Write
+    access: [Read,Write]
     type: U8
     minValue: 0
     maxValue: 100
@@ -251,14 +251,14 @@ registers:
     description: Reports the state of Arm.
   TrqArm:
     address: 72
-    access: Read/Write
+    access: [Read,Write]
     type: U8
     minValue: 0
     maxValue: 255
     description: Torque limit for Arm.
   SpdArm:
     address: 88
-    access: Read/Write
+    access: [Read,Write]
     type: U8
     minValue: 0
     maxValue: 20
